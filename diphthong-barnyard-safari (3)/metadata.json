@@ -1,0 +1,6 @@
+{
+  "name": "Diphthong Barnyard Safari",
+  "description": "An interactive phonics safari app featuring practice, quiz, cow adventure game, branching story time, and sticker album.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
